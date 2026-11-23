@@ -1,0 +1,18 @@
+# Credenciales (nunca subir)
+.env
+*.key
+*.pem
+secrets/
+
+# Compilación
+build/
+out/
+*.exe
+*.o
+*.obj
+*.pdb
+
+# Editores
+.vs/
+.vscode/
+*.user
