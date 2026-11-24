@@ -5,14 +5,25 @@
 secrets/
 
 # Compilación
+bin/
+obj/
 build/
 out/
 *.exe
 *.o
 *.obj
 *.pdb
+*.dll
 
-# Editores
+# Code::Blocks
+*.depend
+*.layout
+
+# Otros editores
 .vs/
 .vscode/
 *.user
+
+# Blender 
+*.blend1
+*.blend2
