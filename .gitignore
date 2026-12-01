@@ -27,3 +27,5 @@ out/
 # Blender 
 *.blend1
 *.blend2
+
+!assets/avatars/**/*.obj
