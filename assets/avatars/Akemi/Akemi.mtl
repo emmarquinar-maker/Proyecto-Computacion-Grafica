@@ -1,0 +1,252 @@
+# Blender 5.3.0 MTL File: 'Akemi.blend'
+# www.blender.org
+
+newmtl Akemi_textura_00_Polo_verde_petróleo
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_00.png
+
+newmtl Akemi_textura_01_Polo_verde_petróleo
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_01.png
+
+newmtl Akemi_textura_02_Piel_cálida
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_02.png
+
+newmtl Akemi_textura_03_Piel_cálida
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_03.png
+
+newmtl Akemi_textura_04_Suela_gris_clara
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_04.png
+
+newmtl Akemi_textura_05_Zapatilla_grafito
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_05.png
+
+newmtl Akemi_textura_06_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_06.png
+
+newmtl Akemi_textura_07_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_07.png
+
+newmtl Akemi_textura_08_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_08.png
+
+newmtl Akemi_textura_09_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_09.png
+
+newmtl Akemi_textura_10_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_10.png
+
+newmtl Akemi_textura_11_Polo_verde_petróleo
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_11.png
+
+newmtl Akemi_textura_12_Piel_cálida
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_12.png
+
+newmtl Akemi_textura_13_Piel_cálida
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_13.png
+
+newmtl Akemi_textura_14_Suela_gris_clara
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_14.png
+
+newmtl Akemi_textura_15_Zapatilla_grafito
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_15.png
+
+newmtl Akemi_textura_16_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_16.png
+
+newmtl Akemi_textura_17_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_17.png
+
+newmtl Akemi_textura_18_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_18.png
+
+newmtl Akemi_textura_19_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_19.png
+
+newmtl Akemi_textura_20_Cordones_oscuros
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_20.png
+
+newmtl Akemi_textura_21_Pantalón_negro_recto
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_21.png
+
+newmtl Akemi_textura_22_3DModel
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_22.png
+
+newmtl Akemi_textura_22_Interior_bucal.001
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_22.png
+
+newmtl Akemi_textura_23_Piel_cálida
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Akemi_textura_23.png
