@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+  <FileVersion major="1" minor="6" />
+  <Project>
+    <Option title="Pool UNT" />
+    <Option makefile="Makefile" />
+    <Option makefile_is_custom="1" />
+    <Option compiler="gcc" />
+    <Build>
+      <Target title="Release">
+        <Option output="build/PoolUNT" prefix_auto="0" extension_auto="0" />
+        <Option working_dir="." />
+        <Option type="1" />
+        <Option compiler="gcc" />
+      </Target>
+    </Build>
+    <MakeCommands>
+      <Build command="$make -f &quot;$makefile&quot; all" />
+      <CompileFile command="$make -f &quot;$makefile&quot; all" />
+      <Clean command="$make -f &quot;$makefile&quot; clean" />
+      <DistClean command="$make -f &quot;$makefile&quot; clean" />
+      <AskRebuildNeeded command="$make -q -f &quot;$makefile&quot; all" />
+      <SilentBuild command="$make -s -f &quot;$makefile&quot; all" />
+    </MakeCommands>
+    <Unit filename="src/main.cpp" />
+    <Unit filename="CMakeLists.txt" />
+    <Unit filename="Makefile" />
+    <Extensions />
+  </Project>
+</CodeBlocks_project_file>

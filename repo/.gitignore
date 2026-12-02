@@ -1,0 +1,8 @@
+/build/
+/resultados/
+/.venv/
+/.voz/
+/vosk-model-small-es-0.42/
+__pycache__/
+*.layout
+*.depend
