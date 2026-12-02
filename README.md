@@ -1,97 +1,57 @@
-# Gemelo Digital Inteligente para Emergencias
+# PoolUNT · Gemelo digital para emergencias
 
-Proyecto Final de **Computación Gráfica (CG2026)**.
+Proyecto final de **Computación Gráfica (CG2026)** de la Universidad Nacional de Trujillo.
 
-Sistema gráfico interactivo en C++ y OpenGL que representa una instalación real, simula emergencias, evalúa rutas de evacuación y permite comunicarse por voz con avatares digitalizados de los integrantes.
+PoolUNT representa el Pool de Aulas de la UNT en un entorno interactivo desarrollado con C++ y OpenGL. Permite simular incendios y temblores, visualizar rutas de evacuación, modificar obstáculos y dar órdenes por texto o voz a los avatares del equipo.
 
-> Es una herramienta académica. No constituye una certificación de seguridad.
+> Prototipo académico para explorar escenarios de evacuación. No constituye una certificación de seguridad.
 
 ## Integrantes
 
-| Integrante | Avatar | Módulos a cargo |
-| --- | --- | --- |
-| Akemi | [completar] | [completar] |
-| Frank | [completar] | [completar] |
-| Enzo | [completar] | [completar] |
-| Renzo | [completar] | [completar] |
-| Fabrizio | [completar] | [completar] |
-| Gustavo | [completar] | [completar] |
+| Integrante | Aporte |
+|---|---|
+| Akemi | Elaboración inicial del informe técnico. |
+| Enzo | Integración del proyecto, revisión del informe y pruebas en Archcraft. |
+| Fabrizio | Apoyo en el modelado del Pool de Aulas. |
+| Frank | Preparación de los avatares finales integrados al proyecto. |
+| Gustavo | Apoyo al equipo en el uso de Blender. |
+| Renzo | Apoyo al equipo en el uso de Blender. |
 
-## Entorno reconstruido
+## Código y recursos
 
-- **Lugar:** [edificio o instalación elegida]
-- **Ambientes conectados:** [mínimo 3]
-- **Rutas alternativas:** [mínimo 2]
-- **Método de reconstrucción:** [fotogrametría, escaneo o modelado con mediciones propias]
+El proyecto ejecutable está en [`repo/`](repo/). Las dependencias y las instrucciones detalladas se encuentran en la [guía del proyecto](repo/README.md).
 
-## Tecnologías y dependencias
+| Archivo o carpeta | Contenido |
+|---|---|
+| [`repo/src/`](repo/src/) | Código C++ del simulador. |
+| [`repo/assets/entorno/`](repo/assets/entorno/) | Modelo 3D del Pool de Aulas. |
+| [`repo/assets/avatars/`](repo/assets/avatars/) | Los seis avatares finales en formato GLB. |
+| [`repo/rutas_pool.txt`](repo/rutas_pool.txt) | Configuración de navegación y destinos. |
+| [`repo/voz.py`](repo/voz.py) | Interfaz para órdenes por texto y micrófono. |
+| [`repo/pruebas/verificar.py`](repo/pruebas/verificar.py) | Script de verificación del proyecto. |
 
-| Dependencia | Para qué se usa | Por qué se eligió |
-| --- | --- | --- |
-| C++ [versión] | Lenguaje principal | Requisito del curso |
-| OpenGL 3.3 Core | API gráfica | Requisito del curso |
-| GLFW | Ventana y entrada | [completar] |
-| GLAD | Cargador de OpenGL | [completar] |
-| GLM | Matemática (matrices, vectores) | [completar] |
-| Assimp | Importar modelos | [completar] |
-| [STT / TTS / IA] | [completar] | [completar] |
+## Arranque en Linux
 
-## Requisitos
+Después de instalar las dependencias indicadas en la [guía del proyecto](repo/README.md), ejecuta:
 
-- Sistema operativo: [Windows / Linux]
-- Compilador: [Visual Studio 2022 / g++ / etc.]
-- CMake [versión], si se usa
-
-## Cómo compilar y ejecutar
-
-```
+```bash
 git clone https://github.com/emmarquinar-maker/Proyecto-Computacion-Grafica.git
-cd Proyecto-Computacion-Grafica
-[comandos de compilación]
-[comando para ejecutar]
+cd Proyecto-Computacion-Grafica/repo
+make Release
+./build/PoolUNT
 ```
 
-## Configuración de servicios externos
+Ejecuta el programa desde `repo/` para que encuentre `rutas_pool.txt` y los recursos. Para probar órdenes escritas con el simulador abierto, abre una segunda terminal en `repo/` y ejecuta `python3 voz.py --texto`. La captura por micrófono usa Vosk. El intérprete también admite reglas locales para procesar órdenes sin Ollama.
 
-Las claves de API **no se suben al repositorio**. Cada integrante crea un archivo `.env` local (ignorado por Git) con:
+## Controles de emergencia
 
-```
-STT_API_KEY=...
-IA_API_KEY=...
-TTS_API_KEY=...
-```
+| Tecla | Acción |
+|---|---|
+| `T` | Activa un temblor e inicia la evacuación. |
+| `I` | Activa un incendio e inicia la evacuación. |
+| `B` + clic | Coloca o mueve un obstáculo. |
+| `R` | Muestra u oculta las rutas. |
 
-El sistema tiene una **modalidad sin servicios externos** para que siga funcionando si falla la red: [explicar cómo activarla].
+## Documentación de la entrega
 
-## Controles
-
-| Tecla / acción | Función |
-| --- | --- |
-| [completar] | [completar] |
-
-## Estructura del repositorio
-
-```
-src/        Código fuente C++ por módulos
-shaders/    Shaders GLSL (.vert, .frag)
-assets/     Modelos y texturas
-docs/       Informes, bitácora de campo y mediciones
-```
-
-## Módulos
-
-Renderizador, escena y recursos, animación, física y colisiones, navegación, simulación, interfaz, entrada de audio, STT, orquestador de IA, TTS, visemas y métricas.
-
-## Estado del proyecto
-
-- [ ] Reconstrucción del entorno
-- [ ] Avatares con 20 articulaciones
-- [ ] Pipeline gráfico e inspector de vértices
-- [ ] Iluminación y texturas
-- [ ] Simulación y navegación
-- [ ] STT, IA, TTS y sincronización labial
-- [ ] Informes y video
-
-## Recursos y licencias
-
-Procedencia, licencias y autorizaciones de los recursos 3D: ver `docs/`.
+El informe técnico, el inventario de recursos 3D, la bitácora, el informe experimental, el video y el registro de contribuciones se entregan por separado. La procedencia de los modelos se describe en el inventario de recursos 3D.
